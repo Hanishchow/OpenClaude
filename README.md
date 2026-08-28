@@ -17,7 +17,7 @@ OpenClaude is a local AI integration layer that lets you use Claude Code with NV
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/YOUR_USERNAME/OpenClaude.git
+git clone https://github.com/Hanishchow/OpenClaude.git
 cd OpenClaude
 
 # 2. Configure your NVIDIA API key
@@ -72,8 +72,6 @@ cp config/env.example config/.env
 # Route prompt to optimal model
 ./cli/nim-route.sh "description of task"
 
-# List available models
-./cli/nim-models.sh
 ```
 
 ## Environment Variables
